@@ -1,0 +1,401 @@
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+[]
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+v = 4
+while(v>0){ print(v)
+v = ArithExp(op=2, e1=v, e2=1) }
+print(v)
+
+SYM TABLE
+[]
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+v - 0
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+while(v>0){ print(v)
+v = ArithExp(op=2, e1=v, e2=1) }
+print(v)
+
+SYM TABLE
+v - 0
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+v - 4
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+print(v)
+
+SYM TABLE
+v - 4
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+print(v)
+while(v>0){ print(v)
+v = ArithExp(op=2, e1=v, e2=1) }
+
+SYM TABLE
+v - 4
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+print(v)
+while(v>0){ print(v)
+v = ArithExp(op=2, e1=v, e2=1) }
+v = ArithExp(op=2, e1=v, e2=1)
+
+SYM TABLE
+v - 4
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+print(v)
+while(v>0){ print(v)
+v = ArithExp(op=2, e1=v, e2=1) }
+
+SYM TABLE
+v - 4
+
+OUTPUT
+[v]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+print(v)
+
+SYM TABLE
+v - 3
+
+OUTPUT
+[v]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+print(v)
+while(v>0){ print(v)
+v = ArithExp(op=2, e1=v, e2=1) }
+
+SYM TABLE
+v - 3
+
+OUTPUT
+[v]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+print(v)
+while(v>0){ print(v)
+v = ArithExp(op=2, e1=v, e2=1) }
+v = ArithExp(op=2, e1=v, e2=1)
+
+SYM TABLE
+v - 3
+
+OUTPUT
+[v]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+print(v)
+while(v>0){ print(v)
+v = ArithExp(op=2, e1=v, e2=1) }
+
+SYM TABLE
+v - 3
+
+OUTPUT
+[v, v]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+print(v)
+
+SYM TABLE
+v - 2
+
+OUTPUT
+[v, v]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+print(v)
+while(v>0){ print(v)
+v = ArithExp(op=2, e1=v, e2=1) }
+
+SYM TABLE
+v - 2
+
+OUTPUT
+[v, v]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+print(v)
+while(v>0){ print(v)
+v = ArithExp(op=2, e1=v, e2=1) }
+v = ArithExp(op=2, e1=v, e2=1)
+
+SYM TABLE
+v - 2
+
+OUTPUT
+[v, v]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+print(v)
+while(v>0){ print(v)
+v = ArithExp(op=2, e1=v, e2=1) }
+
+SYM TABLE
+v - 2
+
+OUTPUT
+[v, v, v]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+print(v)
+
+SYM TABLE
+v - 1
+
+OUTPUT
+[v, v, v]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+print(v)
+while(v>0){ print(v)
+v = ArithExp(op=2, e1=v, e2=1) }
+
+SYM TABLE
+v - 1
+
+OUTPUT
+[v, v, v]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+print(v)
+while(v>0){ print(v)
+v = ArithExp(op=2, e1=v, e2=1) }
+v = ArithExp(op=2, e1=v, e2=1)
+
+SYM TABLE
+v - 1
+
+OUTPUT
+[v, v, v]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+print(v)
+while(v>0){ print(v)
+v = ArithExp(op=2, e1=v, e2=1) }
+
+SYM TABLE
+v - 1
+
+OUTPUT
+[v, v, v, v]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+print(v)
+
+SYM TABLE
+v - 0
+
+OUTPUT
+[v, v, v, v]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+v - 0
+
+OUTPUT
+[v, v, v, v]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+

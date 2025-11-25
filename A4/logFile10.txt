@@ -1,0 +1,573 @@
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+[]
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+new HeapAlloc(v, 20);
+Ref(Ref(int)) a
+new HeapAlloc(a, v);
+new HeapAlloc(v, 30);
+print(readHeap(readHeap(a)))
+
+SYM TABLE
+[]
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+v - (0,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+Ref(Ref(int)) a
+new HeapAlloc(a, v);
+new HeapAlloc(v, 30);
+print(readHeap(readHeap(a)))
+
+SYM TABLE
+v - (0,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] 
+
+-----PROGRAM STATE-----
+STACK
+new HeapAlloc(a, v);
+new HeapAlloc(v, 30);
+print(readHeap(readHeap(a)))
+
+SYM TABLE
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] 
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+a - (0,Ref(int))
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] 
+
+-----PROGRAM STATE-----
+STACK
+new HeapAlloc(v, 30);
+print(readHeap(readHeap(a)))
+
+SYM TABLE
+a - (0,Ref(int))
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] 
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+a - (2,Ref(int))
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] [2->(1,int)] 
+
+-----PROGRAM STATE-----
+STACK
+print(readHeap(readHeap(a)))
+
+SYM TABLE
+a - (2,Ref(int))
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] [2->(1,int)] 
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+a - (2,Ref(int))
+v - (3,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[2->(1,int)] [3->30] 
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+[]
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+new HeapAlloc(v, 20);
+Ref(Ref(int)) a
+new HeapAlloc(a, v);
+new HeapAlloc(v, 30);
+print(readHeap(readHeap(a)))
+
+SYM TABLE
+[]
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+v - (0,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+Ref(Ref(int)) a
+new HeapAlloc(a, v);
+new HeapAlloc(v, 30);
+print(readHeap(readHeap(a)))
+
+SYM TABLE
+v - (0,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] 
+
+-----PROGRAM STATE-----
+STACK
+new HeapAlloc(a, v);
+new HeapAlloc(v, 30);
+print(readHeap(readHeap(a)))
+
+SYM TABLE
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] 
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+a - (0,Ref(int))
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] 
+
+-----PROGRAM STATE-----
+STACK
+new HeapAlloc(v, 30);
+print(readHeap(readHeap(a)))
+
+SYM TABLE
+a - (0,Ref(int))
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] 
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+a - (2,Ref(int))
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] [2->(1,int)] 
+
+-----PROGRAM STATE-----
+STACK
+print(readHeap(readHeap(a)))
+
+SYM TABLE
+a - (2,Ref(int))
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] [2->(1,int)] 
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+a - (2,Ref(int))
+v - (3,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[2->(1,int)] [3->30] 
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+[]
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+new HeapAlloc(v, 20);
+Ref(Ref(int)) a
+new HeapAlloc(a, v);
+new HeapAlloc(v, 30);
+print(readHeap(readHeap(a)))
+
+SYM TABLE
+[]
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+v - (0,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+Ref(Ref(int)) a
+new HeapAlloc(a, v);
+new HeapAlloc(v, 30);
+print(readHeap(readHeap(a)))
+
+SYM TABLE
+v - (0,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] 
+
+-----PROGRAM STATE-----
+STACK
+new HeapAlloc(a, v);
+new HeapAlloc(v, 30);
+print(readHeap(readHeap(a)))
+
+SYM TABLE
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] 
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+a - (0,Ref(int))
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] 
+
+-----PROGRAM STATE-----
+STACK
+new HeapAlloc(v, 30);
+print(readHeap(readHeap(a)))
+
+SYM TABLE
+a - (0,Ref(int))
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] 
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+a - (2,Ref(int))
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] [2->(1,int)] 
+
+-----PROGRAM STATE-----
+STACK
+print(readHeap(readHeap(a)))
+
+SYM TABLE
+a - (2,Ref(int))
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] [2->(1,int)] 
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+a - (2,Ref(int))
+v - (3,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[2->(1,int)] [3->30] 
+

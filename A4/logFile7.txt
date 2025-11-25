@@ -1,0 +1,1134 @@
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+[]
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+new HeapAlloc(v, 20);
+Ref(Ref(int)) a
+new HeapAlloc(a, v);
+print(readHeap(v))
+print(readHeap(readHeap(a)))
+
+SYM TABLE
+[]
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+v - (0,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+Ref(Ref(int)) a
+new HeapAlloc(a, v);
+print(readHeap(v))
+print(readHeap(readHeap(a)))
+
+SYM TABLE
+v - (0,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] 
+
+-----PROGRAM STATE-----
+STACK
+new HeapAlloc(a, v);
+print(readHeap(v))
+print(readHeap(readHeap(a)))
+
+SYM TABLE
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] 
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+a - (0,Ref(int))
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] 
+
+-----PROGRAM STATE-----
+STACK
+print(readHeap(v))
+print(readHeap(readHeap(a)))
+
+SYM TABLE
+a - (0,Ref(int))
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] 
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+a - (2,Ref(int))
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] [2->(1,int)] 
+
+-----PROGRAM STATE-----
+STACK
+print(readHeap(readHeap(a)))
+
+SYM TABLE
+a - (2,Ref(int))
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] [2->(1,int)] 
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+a - (2,Ref(int))
+v - (1,int)
+
+OUTPUT
+[readHeap(v)]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] [2->(1,int)] 
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+[]
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+new HeapAlloc(v, 20);
+Ref(Ref(int)) a
+new HeapAlloc(a, v);
+print(readHeap(v))
+print(ArithExp(op=1, e1=readHeap(readHeap(a)), e2=5))
+
+SYM TABLE
+[]
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+v - (0,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+Ref(Ref(int)) a
+new HeapAlloc(a, v);
+print(readHeap(v))
+print(ArithExp(op=1, e1=readHeap(readHeap(a)), e2=5))
+
+SYM TABLE
+v - (0,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] 
+
+-----PROGRAM STATE-----
+STACK
+new HeapAlloc(a, v);
+print(readHeap(v))
+print(ArithExp(op=1, e1=readHeap(readHeap(a)), e2=5))
+
+SYM TABLE
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] 
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+a - (0,Ref(int))
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] 
+
+-----PROGRAM STATE-----
+STACK
+print(readHeap(v))
+print(ArithExp(op=1, e1=readHeap(readHeap(a)), e2=5))
+
+SYM TABLE
+a - (0,Ref(int))
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] 
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+a - (2,Ref(int))
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] [2->(1,int)] 
+
+-----PROGRAM STATE-----
+STACK
+print(ArithExp(op=1, e1=readHeap(readHeap(a)), e2=5))
+
+SYM TABLE
+a - (2,Ref(int))
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] [2->(1,int)] 
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+a - (2,Ref(int))
+v - (1,int)
+
+OUTPUT
+[readHeap(v)]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] [2->(1,int)] 
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+[]
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+new HeapAlloc(v, 20);
+Ref(Ref(int)) a
+new HeapAlloc(a, v);
+print(readHeap(v))
+print(ArithExp(op=1, e1=readHeap(readHeap(a)), e2=5))
+
+SYM TABLE
+[]
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+v - (0,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+Ref(Ref(int)) a
+new HeapAlloc(a, v);
+print(readHeap(v))
+print(ArithExp(op=1, e1=readHeap(readHeap(a)), e2=5))
+
+SYM TABLE
+v - (0,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] 
+
+-----PROGRAM STATE-----
+STACK
+new HeapAlloc(a, v);
+print(readHeap(v))
+print(ArithExp(op=1, e1=readHeap(readHeap(a)), e2=5))
+
+SYM TABLE
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] 
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+a - (0,Ref(int))
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] 
+
+-----PROGRAM STATE-----
+STACK
+print(readHeap(v))
+print(ArithExp(op=1, e1=readHeap(readHeap(a)), e2=5))
+
+SYM TABLE
+a - (0,Ref(int))
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] 
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+a - (2,Ref(int))
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] [2->(1,int)] 
+
+-----PROGRAM STATE-----
+STACK
+print(ArithExp(op=1, e1=readHeap(readHeap(a)), e2=5))
+
+SYM TABLE
+a - (2,Ref(int))
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] [2->(1,int)] 
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+a - (2,Ref(int))
+v - (1,int)
+
+OUTPUT
+[readHeap(v)]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] [2->(1,int)] 
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+[]
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+new HeapAlloc(v, 20);
+Ref(Ref(int)) a
+new HeapAlloc(a, v);
+a = ArithExp(op=1, e1=readHeap(readHeap(a)), e2=5)
+print(readHeap(v))
+print(a)
+
+SYM TABLE
+[]
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+v - (0,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+Ref(Ref(int)) a
+new HeapAlloc(a, v);
+a = ArithExp(op=1, e1=readHeap(readHeap(a)), e2=5)
+print(readHeap(v))
+print(a)
+
+SYM TABLE
+v - (0,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] 
+
+-----PROGRAM STATE-----
+STACK
+new HeapAlloc(a, v);
+a = ArithExp(op=1, e1=readHeap(readHeap(a)), e2=5)
+print(readHeap(v))
+print(a)
+
+SYM TABLE
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] 
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+a - (0,Ref(int))
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] 
+
+-----PROGRAM STATE-----
+STACK
+a = ArithExp(op=1, e1=readHeap(readHeap(a)), e2=5)
+print(readHeap(v))
+print(a)
+
+SYM TABLE
+a - (0,Ref(int))
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] 
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+a - (2,Ref(int))
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] [2->(1,int)] 
+
+-----PROGRAM STATE-----
+STACK
+print(readHeap(v))
+print(a)
+
+SYM TABLE
+a - (2,Ref(int))
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] [2->(1,int)] 
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+[]
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+new HeapAlloc(v, 20);
+Ref(Ref(int)) a
+new HeapAlloc(a, v);
+print(readHeap(v))
+print(ArithExp(op=1, e1=readHeap(readHeap(a)), e2=5))
+
+SYM TABLE
+[]
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+v - (0,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+Ref(Ref(int)) a
+new HeapAlloc(a, v);
+print(readHeap(v))
+print(ArithExp(op=1, e1=readHeap(readHeap(a)), e2=5))
+
+SYM TABLE
+v - (0,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] 
+
+-----PROGRAM STATE-----
+STACK
+new HeapAlloc(a, v);
+print(readHeap(v))
+print(ArithExp(op=1, e1=readHeap(readHeap(a)), e2=5))
+
+SYM TABLE
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] 
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+a - (0,Ref(int))
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] 
+
+-----PROGRAM STATE-----
+STACK
+print(readHeap(v))
+print(ArithExp(op=1, e1=readHeap(readHeap(a)), e2=5))
+
+SYM TABLE
+a - (0,Ref(int))
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] 
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+a - (2,Ref(int))
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] [2->(1,int)] 
+
+-----PROGRAM STATE-----
+STACK
+print(ArithExp(op=1, e1=readHeap(readHeap(a)), e2=5))
+
+SYM TABLE
+a - (2,Ref(int))
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] [2->(1,int)] 
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+a - (2,Ref(int))
+v - (1,int)
+
+OUTPUT
+[readHeap(v)]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] [2->(1,int)] 
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+[]
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+new HeapAlloc(v, 20);
+Ref(Ref(int)) a
+new HeapAlloc(a, v);
+print(readHeap(v))
+print(ArithExp(op= +, e1=readHeap(readHeap(a)), e2=5))
+
+SYM TABLE
+[]
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+v - (0,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+Ref(Ref(int)) a
+new HeapAlloc(a, v);
+print(readHeap(v))
+print(ArithExp(op= +, e1=readHeap(readHeap(a)), e2=5))
+
+SYM TABLE
+v - (0,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[]
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] 
+
+-----PROGRAM STATE-----
+STACK
+new HeapAlloc(a, v);
+print(readHeap(v))
+print(ArithExp(op= +, e1=readHeap(readHeap(a)), e2=5))
+
+SYM TABLE
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] 
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+a - (0,Ref(int))
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] 
+
+-----PROGRAM STATE-----
+STACK
+print(readHeap(v))
+print(ArithExp(op= +, e1=readHeap(readHeap(a)), e2=5))
+
+SYM TABLE
+a - (0,Ref(int))
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] 
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+a - (2,Ref(int))
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] [2->(1,int)] 
+
+-----PROGRAM STATE-----
+STACK
+print(ArithExp(op= +, e1=readHeap(readHeap(a)), e2=5))
+
+SYM TABLE
+a - (2,Ref(int))
+v - (1,int)
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] [2->(1,int)] 
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+a - (2,Ref(int))
+v - (1,int)
+
+OUTPUT
+[readHeap(v)]
+
+FILE TABLE
+[]
+
+HEAP
+[1->20] [2->(1,int)] 
+

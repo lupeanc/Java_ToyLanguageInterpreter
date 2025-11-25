@@ -1,0 +1,275 @@
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+[]
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+
+-----PROGRAM STATE-----
+STACK
+v = test.txt
+openRead(v);
+int number
+readFile(v,number);
+print(number)
+readFile(v,number);
+print(number)
+closeRead(v);
+
+SYM TABLE
+[]
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+v - 
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+
+-----PROGRAM STATE-----
+STACK
+openRead(v);
+int number
+readFile(v,number);
+print(number)
+readFile(v,number);
+print(number)
+closeRead(v);
+
+SYM TABLE
+v - 
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+v - test.txt
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+
+-----PROGRAM STATE-----
+STACK
+int number
+readFile(v,number);
+print(number)
+readFile(v,number);
+print(number)
+closeRead(v);
+
+SYM TABLE
+v - test.txt
+
+OUTPUT
+[]
+
+FILE TABLE
+[]
+
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+v - test.txt
+
+OUTPUT
+[]
+
+FILE TABLE
+test.txt
+
+
+-----PROGRAM STATE-----
+STACK
+readFile(v,number);
+print(number)
+readFile(v,number);
+print(number)
+closeRead(v);
+
+SYM TABLE
+v - test.txt
+
+OUTPUT
+[]
+
+FILE TABLE
+test.txt
+
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+v - test.txt
+number - 0
+
+OUTPUT
+[]
+
+FILE TABLE
+test.txt
+
+
+-----PROGRAM STATE-----
+STACK
+print(number)
+readFile(v,number);
+print(number)
+closeRead(v);
+
+SYM TABLE
+v - test.txt
+number - 0
+
+OUTPUT
+[]
+
+FILE TABLE
+test.txt
+
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+v - test.txt
+number - 24
+
+OUTPUT
+[]
+
+FILE TABLE
+test.txt
+
+
+-----PROGRAM STATE-----
+STACK
+readFile(v,number);
+print(number)
+closeRead(v);
+
+SYM TABLE
+v - test.txt
+number - 24
+
+OUTPUT
+[]
+
+FILE TABLE
+test.txt
+
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+v - test.txt
+number - 24
+
+OUTPUT
+[number]
+
+FILE TABLE
+test.txt
+
+
+-----PROGRAM STATE-----
+STACK
+print(number)
+closeRead(v);
+
+SYM TABLE
+v - test.txt
+number - 24
+
+OUTPUT
+[number]
+
+FILE TABLE
+test.txt
+
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+v - test.txt
+number - 76
+
+OUTPUT
+[number]
+
+FILE TABLE
+test.txt
+
+
+-----PROGRAM STATE-----
+STACK
+closeRead(v);
+
+SYM TABLE
+v - test.txt
+number - 76
+
+OUTPUT
+[number]
+
+FILE TABLE
+test.txt
+
+
+-----PROGRAM STATE-----
+STACK
+[]
+
+SYM TABLE
+v - test.txt
+number - 76
+
+OUTPUT
+[number, number]
+
+FILE TABLE
+test.txt
+
+
